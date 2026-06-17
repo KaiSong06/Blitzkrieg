@@ -1,0 +1,5 @@
+# Design/planning docs generated during brainstorming and planning — not committed
+docs/superpowers/
+
+# Build output — regenerated from core/ by build.ps1 / build.sh on every run
+adapters/
